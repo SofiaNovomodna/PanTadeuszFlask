@@ -26,18 +26,9 @@
 
             <div class="nav flex-column nav-pills">
                 <a class="nav-link active mb-1" href="./">Home</a>
-                <a class="nav-link mb-1" href="./k1">Book I</a>
-                <a class="nav-link mb-1" href="./k2">Book II</a>
-                <a class="nav-link mb-1" href="./k3">Book III</a>
-                <a class="nav-link mb-1" href="./k4">Book IV</a>
-                <a class="nav-link mb-1" href="./k5">Book V</a>
-                <a class="nav-link mb-1" href="./k6">Book VI</a>
-                <a class="nav-link mb-1" href="./k7">Book VII</a>
-                <a class="nav-link mb-1" href="./k8">Book VIII</a>
-                <a class="nav-link mb-1" href="./k9">Book IX</a>
-                <a class="nav-link mb-1" href="./k10">Book X</a>
-                <a class="nav-link mb-1" href="./k11">Book XI</a>
-                <a class="nav-link mb-1" href="./k12">Book XII</a>
+                {% for book in range(1,13) %}
+                    <li><a class="nav-link mb-1" href="./k{{book}}">Book {{book}}</a></li>
+                {% endfor %}
             </div>
 
         </nav>
